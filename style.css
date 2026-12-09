@@ -135,6 +135,5 @@ footer .kves{display:inline-block;margin:0 0 14px}footer .kves img{display:block
 .pills span{background:#fff;border:1px solid #d5e0ea;border-radius:99px;padding:3px 7px;font-size:11px;font-weight:700;color:var(--navy)}
 .pills span.on{background:var(--green);border-color:var(--green);color:#0B1621}
 .card2.meal{align-items:center}
-.card2.meal>span:nth-of-type(2),.card2.meal>span:not(.fd){flex:1}
-.card2 .fd{display:flex;gap:1px;flex:none}
-.card2 .fd img,.card2 img.fi{width:20px;height:20px;flex:none}
+.card2.meal>span:not(.fd):not(.fi){flex:1}
+.card2 .fd,.card2 .fi{flex:none;font-size:16px;line-height:1;letter-spacing:1px;font-family:"Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif}
