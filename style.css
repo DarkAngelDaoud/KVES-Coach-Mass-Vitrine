@@ -112,3 +112,29 @@ footer a{color:var(--navy)}
 .vid{background:#0b1a28;padding:40px 20px 30px;text-align:center}.vid h2{color:#fff}.vid video{display:block;width:100%;max-width:900px;height:auto;margin:0 auto;border-radius:18px;box-shadow:0 20px 50px rgba(0,0,0,.5);background:#000}
 
 footer .kves{display:inline-block;margin:0 0 14px}footer .kves img{display:block;width:min(240px,70vw);height:auto}
+
+/* ===== 2026-12 : style illustré (Coach-Mass v20) ===== */
+.who{background:#0B1621;color:#fff;padding:40px 20px 34px;text-align:center}
+.who h2{color:#fff}.who h2 b{color:var(--green)}
+.cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;max-width:900px;margin:0 auto}
+.pc{margin:0;background:#122030;border:1px solid #223447;border-radius:20px;padding:18px 14px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.pc .av{position:relative;display:block}
+.pc .av img:first-child{display:block;width:96px;height:96px;border-radius:50%;box-shadow:0 0 0 4px rgba(91,140,255,.25),0 12px 28px rgba(0,0,0,.45)}
+.pc .ob{position:absolute;top:-4px;right:-6px;width:26px;height:26px;border-radius:7px;box-shadow:0 3px 8px rgba(0,0,0,.4)}
+.pc figcaption b{display:block;font-size:18px;color:#fff}
+.pc figcaption span{display:block;color:#b7cfe0;font-size:14px;margin-top:4px}
+.ex3{color:#8fa9bf;font-size:13px;margin:16px 0 0}
+.exh{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.exh img{width:34px;height:34px;border-radius:50%}
+.exh small{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);font-weight:700}
+.exh b{font-size:16px;color:var(--navy)}
+.fig.c-fatou i{background:#F59E0B}
+.fig.c-fatou .h{background:#7A4A2E;box-shadow:0 0 0 3px #F59E0B}
+.fig.c-fatou .l,.fig.c-fatou .r{background:#D97706}
+.pills{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin:4px 0 8px}
+.pills span{background:#fff;border:1px solid #d5e0ea;border-radius:99px;padding:3px 7px;font-size:11px;font-weight:700;color:var(--navy)}
+.pills span.on{background:var(--green);border-color:var(--green);color:#0B1621}
+.card2.meal{align-items:center}
+.card2.meal>span:nth-of-type(2),.card2.meal>span:not(.fd){flex:1}
+.card2 .fd{display:flex;gap:1px;flex:none}
+.card2 .fd img,.card2 img.fi{width:20px;height:20px;flex:none}
