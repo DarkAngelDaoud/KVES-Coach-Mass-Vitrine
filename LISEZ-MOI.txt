@@ -1,7 +1,7 @@
 PAGE VITRINE COACH-MASS KVES · GUIDE D'UTILISATION (mis à jour le 9 décembre 2026)
 
 Adresse publique : https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/
-Tableau de bord des visites : https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/tableau-de-bord.html
+Tableau de bord des visites (commun aux deux vitrines) : https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/tableau-de-bord.html
 (Le fichier README.md décrit le dépôt en détail ; ce guide donne les gestes du quotidien.)
 
 1. METTRE À JOUR LA PAGE
@@ -29,26 +29,11 @@ Tableau de bord des visites : https://darkangeldaoud.github.io/KVES-Coach-Mass-V
    Exemple : https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/?ref=tiktok-bio
 
 3. LIRE LES STATISTIQUES
-   Ouvre le tableau de bord, tape ta phrase secrète (celle du secret STATS_PASSPHRASE), et coche
-   « Se souvenir sur cet appareil » seulement sur ton propre téléphone ou ordinateur.
-   Les chiffres sont mis à jour automatiquement, sans rien régler : GitHub essaie deux fois par heure
-   (vers xxh23 et xxh53 UTC) et à chaque modification de la vitrine. GitHub retarde ou saute souvent ces essais :
-   compte plusieurs mises à jour par jour, pas une à heure fixe.
-   Pour forcer une mise à jour : onglet Actions > « Mise à jour des statistiques GoatCounter » > Run workflow.
-   Les chiffres sont publiés uniquement CHIFFRÉS (data.json) : sans la phrase secrète, personne ne peut les lire.
-
-4. LES DEUX SECRETS (Settings > Secrets and variables > Actions)
-   - GOATCOUNTER_TOKEN : clé d'API GoatCounter (compte kvesservicisesandtech.goatcounter.com).
-   - STATS_PASSPHRASE : phrase secrète d'au moins 12 caractères, la même dans les deux vitrines.
-   Pour changer de phrase : modifie le secret dans les deux vitrines, relance le workflow, puis tape la nouvelle phrase dans le tableau de bord
-   (bouton « Oublier la phrase secrète sur cet appareil » en bas de page si l'ancienne était mémorisée).
-
-5. SI QUELQUE CHOSE NE VA PAS
-   - Les chiffres ne bougent plus depuis plus d'une journée : onglet Actions > « Mise à jour des statistiques GoatCounter »,
-     regarde si les dernières exécutions sont rouges (le message dit pourquoi) ; sinon lance Run workflow.
-   - Le tableau de bord dit « En attente de la première mise à jour » : lance le workflow à la main (point 3).
-   - Le workflow est en rouge avec « STATS_PASSPHRASE est absent ou trop court » : crée ou corrige le secret (point 4).
-   - « Phrase secrète incorrecte » : vérifie la phrase enregistrée dans le secret STATS_PASSPHRASE.
+   Un seul tableau de bord pour les deux vitrines, dans le dépôt KVES-Auto-Manag-Vitrine :
+   https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/tableau-de-bord.html
+   Il a un filtre « Tout / Auto-Manag / Coach-Mass ». L'ancien tableau de ce dépôt a été supprimé.
+   La mise à jour des chiffres, la phrase secrète et les secrets GitHub se gèrent dans KVES-Auto-Manag-Vitrine
+   (voir son LISEZ-MOI.txt). Ce dépôt n'a plus besoin des secrets GOATCOUNTER_TOKEN et STATS_PASSPHRASE.
 
 CONFIDENTIALITÉ
 Le compteur GoatCounter ne dépose aucun cookie et ne stocke pas d'adresse IP en clair. Il voit la page vitrine, pas l'intérieur
