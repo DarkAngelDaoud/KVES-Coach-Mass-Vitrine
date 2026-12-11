@@ -31,7 +31,7 @@ Tableau de bord des visites (commun aux deux vitrines) : https://darkangeldaoud.
 3. LIRE LES STATISTIQUES
    Un seul tableau de bord pour les deux vitrines, dans le dépôt KVES-Auto-Manag-Vitrine :
    https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/tableau-de-bord.html
-   Il a un filtre « Tout / Auto-Manag / Coach-Mass ». L'ancienne adresse de ce dépôt redirige vers lui.
+   Il a un filtre « Tout / Auto-Manag / Coach-Mass ». L'ancien tableau de ce dépôt a été supprimé.
    La mise à jour des chiffres, la phrase secrète et les secrets GitHub se gèrent dans KVES-Auto-Manag-Vitrine
    (voir son LISEZ-MOI.txt). Ce dépôt n'a plus besoin des secrets GOATCOUNTER_TOKEN et STATS_PASSPHRASE.
 

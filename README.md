@@ -10,7 +10,6 @@ L'application elle-même est dans le dépôt [Coach-Mass-KVES](https://github.co
 |---|---|
 | `index.html`, `style.css`, `anim.js` | La page vitrine |
 | `img/`, `video/` | Captures, logos et vidéo de présentation |
-| `tableau-de-bord.html` | Redirection vers le tableau de bord commun, dans [KVES-Auto-Manag-Vitrine](https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/tableau-de-bord.html) |
 | `.github/workflows/codeql.yml` | Analyse de sécurité automatique du code |
 
 ## Statistiques de visites
