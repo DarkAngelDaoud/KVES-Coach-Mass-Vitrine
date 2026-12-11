@@ -143,3 +143,4 @@ footer .kves{display:inline-block;margin:0 0 14px}footer .kves img{display:block
 .vgrid figure{margin:0}
 .vgrid video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:14px;background:#000;box-shadow:0 12px 30px rgba(0,0,0,.45)}
 .vgrid figcaption{color:#d6e6f1;font-weight:700;margin-top:8px;font-size:15px}
+.contact{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:10px 0 30px}.contact .btn{min-width:170px;text-align:center}.contact .tel{background:transparent;color:inherit;border:2px solid var(--green)}
