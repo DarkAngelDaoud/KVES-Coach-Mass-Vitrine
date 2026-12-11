@@ -10,19 +10,12 @@ L'application elle-même est dans le dépôt [Coach-Mass-KVES](https://github.co
 |---|---|
 | `index.html`, `style.css`, `anim.js` | La page vitrine |
 | `img/`, `video/` | Captures, logos et vidéo de présentation |
-| `tableau-de-bord.html`, `tdb.js`, `tdb.css` | Tableau de bord des visites, **protégé par une phrase secrète** |
-| `data.json` | Statistiques de visites **chiffrées** (illisibles sans la phrase secrète) |
-| `.github/workflows/statistiques.yml` | Met à jour `data.json` toutes les 6 heures depuis GoatCounter |
+| `tableau-de-bord.html` | Redirection vers le tableau de bord commun, dans [KVES-Auto-Manag-Vitrine](https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/tableau-de-bord.html) |
 | `.github/workflows/codeql.yml` | Analyse de sécurité automatique du code |
 
 ## Statistiques de visites
 
-Le compteur GoatCounter ne dépose aucun cookie et ne stocke pas d'adresse IP en clair. Le workflow récupère les chiffres, les chiffre (PBKDF2-SHA256 600 000 itérations, puis AES-256-GCM) et n'enregistre que la version chiffrée : le dépôt reste public sans exposer les chiffres.
-
-Deux secrets sont nécessaires dans **Settings > Secrets and variables > Actions** :
-
-- `GOATCOUNTER_TOKEN` : clé d'API GoatCounter (lecture des statistiques) ;
-- `STATS_PASSPHRASE` : phrase secrète d'au moins 12 caractères, la même que celle à taper dans le tableau de bord.
+Le compteur GoatCounter (sans cookie, sans adresse IP en clair) compte les visites de cette vitrine. Les chiffres des deux vitrines se lisent dans un seul tableau de bord, chiffré et protégé par une phrase secrète, hébergé dans le dépôt KVES-Auto-Manag-Vitrine : <https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/tableau-de-bord.html>
 
 Le suivi par canal se fait en ajoutant `?ref=NOM` à l'adresse (voir `LISEZ-MOI.txt`).
 

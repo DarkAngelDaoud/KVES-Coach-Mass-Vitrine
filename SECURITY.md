@@ -6,8 +6,8 @@
 Sur GitHub : onglet **Security** du dépôt > **Report a vulnerability** (signalement privé). Merci de ne pas publier la faille avant sa correction, et de préciser la page concernée, le navigateur et les étapes pour la reproduire.
 
 ## Ce qui protège ce dépôt
-- Politique de sécurité de contenu (CSP) stricte : seuls les scripts du site et le compteur GoatCounter sont autorisés sur la vitrine, et aucun script externe sur le tableau de bord.
-- Statistiques publiées uniquement sous forme chiffrée (`data.json`) ; la phrase secrète et la clé GoatCounter restent dans les secrets GitHub, jamais dans le code.
+- Politique de sécurité de contenu (CSP) stricte : seuls les scripts du site et le compteur GoatCounter sont autorisés sur la vitrine, et aucun script externe sur le tableau de bord (désormais hébergé dans KVES-Auto-Manag-Vitrine).
+- Statistiques publiées uniquement sous forme chiffrée, dans le dépôt KVES-Auto-Manag-Vitrine ; la phrase secrète et la clé GoatCounter restent dans les secrets GitHub, jamais dans le code.
 - Analyse CodeQL à chaque modification et chaque semaine, mises à jour des actions GitHub suivies par Dependabot, détection des secrets et protection à l'envoi activées.
 
 ## Limites connues
