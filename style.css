@@ -41,7 +41,7 @@ footer a{color:var(--navy)}
 .sc .bar{font-weight:800;color:var(--navy);font-size:15px;margin-bottom:10px;display:flex;justify-content:space-between}
 .card2{background:#fff;border-radius:14px;padding:10px 12px;margin-bottom:8px;box-shadow:0 3px 10px rgba(5,69,113,.1);font-size:13px;display:flex;justify-content:space-between;gap:6px}
 .card2 b{color:var(--navy)}
-.card2.g b{color:#2f9e6b}
+.card2.g b{color:#1f7a50}
 .card2.r b{color:#c0392b}
 .big{font-size:26px;font-weight:800;color:var(--navy);text-align:center;margin:10px 0}
 .mute2{color:var(--mute);font-size:12px;text-align:center}
