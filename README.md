@@ -1,3 +1,5 @@
+<p align="center"><img src="img/banniere.svg" alt="Coach-Mass KVES : ton coach de poche, à la maison" width="100%"></p>
+
 # Coach-Mass KVES · page vitrine
 
 Page de présentation de **Coach-Mass KVES**, publiée avec GitHub Pages : <https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/>
