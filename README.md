@@ -2,7 +2,7 @@
 
 Page de présentation de **Coach-Mass KVES**, publiée avec GitHub Pages : <https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/>
 
-L'application elle-même est dans le dépôt [Coach-Mass-KVES](https://github.com/DarkAngelDaoud/Coach-Mass-KVES) et s'utilise ici : <https://darkangeldaoud.github.io/Coach-Mass-KVES/>
+L'application elle-même est dans le dépôt [Coach-Mass-KVES](https://github.com/DarkAngelDaoud/Coach-Mass-KVES) et s'utilise ici : <https://coach-mass-kves.github.io/Coach-Mass-KVES/>
 
 ## Contenu
 
