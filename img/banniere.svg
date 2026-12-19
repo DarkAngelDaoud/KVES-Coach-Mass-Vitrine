@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" role="img" aria-labelledby="t"><title id="t">Coach-Mass KVES</title><style>
+text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#fff}.t1{font-size:56px;font-weight:800;animation:m .7s .2s both}.t2{font-size:25px;fill:#C9DDEC;animation:m .7s .6s both}
+.l{fill:none;stroke:#18B169;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;animation:d 1.4s .7s ease-in-out both}.o{animation:o .4s 2s both}
+.h{animation:h 2.4s .6s ease-in-out 3}.f{transform-box:fill-box;transform-origin:50% 50%;animation:f .9s cubic-bezier(.3,1.4,.5,1) both}
+@keyframes m{from{opacity:0;transform:translateY(16px)}}@keyframes d{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}@keyframes o{from{opacity:0}}@keyframes h{50%{transform:translateY(-34px)}}@keyframes f{from{opacity:0;transform:scale(.3) rotate(-40deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect width="1000" height="240" rx="22" fill="#054571"/><g class="h" fill="#18B169"><rect x="700" y="112" width="220" height="16" rx="8" fill="#C9DDEC"/><rect x="716" y="70" width="28" height="100" rx="10"/><rect x="750" y="86" width="20" height="68" rx="8"/><rect x="876" y="70" width="28" height="100" rx="10"/><rect x="850" y="86" width="20" height="68" rx="8"/></g><text class="t1" x="46" y="114">Coach-Mass KVES</text><text class="t2" x="46" y="160">Ton coach de poche, à la maison</text></svg>
