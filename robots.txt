@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/sitemap.xml
