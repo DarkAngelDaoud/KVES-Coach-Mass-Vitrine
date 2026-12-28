@@ -223,6 +223,7 @@ html{scroll-padding-top:16px}body{overflow-x:clip}
 }
 .vgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;max-width:1080px;padding:4px 4px 14px;scrollbar-width:thin;overscroll-behavior-x:contain}
 .vgrid figure{flex:0 0 min(62vw,210px);scroll-snap-align:center}
+@media (min-width:1080px){.vgrid{justify-content:center}.vgrid figure{flex:0 0 194px}}
 .vgrid:focus-visible,summary:focus-visible{outline:3px solid var(--pri);outline-offset:3px;border-radius:12px}
 .faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:10px;padding:0 18px}
 .faq summary{cursor:pointer;font-weight:700;padding:16px 28px 16px 0;list-style:none;position:relative;min-height:48px}.faq summary::-webkit-details-marker{display:none}
